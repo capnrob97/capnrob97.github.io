@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robert Foster: open math problems with home AI</title>
+<style>
+  :root {
+    --bg: #f7f5f0; --card: #ffffff; --ink: #1f2328; --muted: #5d6470;
+    --line: #e3dfd6; --accent: #2457a6; --live: #1a7f4b; --plan: #9a6700;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171a; --card: #1e2125; --ink: #e8e6e1; --muted: #a0a6b0;
+            --line: #33373d; --accent: #7aa7ec; --live: #4cc38a; --plan: #e0b44c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  .lede { color: var(--muted); margin: 0 0 40px; }
+  h2 { font: 600 0.8rem/1 system-ui, sans-serif; letter-spacing: .12em;
+       text-transform: uppercase; color: var(--muted); margin: 40px 0 14px; }
+  .card { background: var(--card); border: 1px solid var(--line);
+          border-radius: 10px; padding: 22px 24px; margin-bottom: 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.25rem; }
+  .row { display: flex; justify-content: space-between; align-items: baseline;
+         gap: 16px; flex-wrap: wrap; }
+  .value { font: 700 1.5rem/1 system-ui, sans-serif; color: var(--accent);
+           white-space: nowrap; }
+  .meta { font: 0.85rem/1.4 system-ui, sans-serif; color: var(--muted); }
+  .badge { display: inline-block; font: 600 0.75rem/1 system-ui, sans-serif;
+           padding: 5px 9px; border-radius: 99px; border: 1px solid currentColor;
+           margin-bottom: 10px; text-transform: uppercase; letter-spacing: .06em; }
+  .badge.running { color: var(--live); }
+  .badge.planning, .badge.paused { color: var(--plan); }
+  .badge.checking { color: var(--accent); }
+  .progress { font: 0.95rem/1.5 system-ui, sans-serif; margin-top: 10px; }
+  .note { font-style: italic; color: var(--muted); margin: 8px 0 0; }
+  .links { margin-top: 12px; font: 0.95rem/1 system-ui, sans-serif; }
+  .links a { color: var(--accent); margin-right: 18px; text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); }
+  footer a { color: var(--accent); }
+  .error { color: #b42318; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Open math problems with home AI</h1>
+  <p class="lede">Robert Foster works on open problems in combinatorics using Claude and a local
+  agent, Clyde, running on a home DGX Spark. Every result is published with its code,
+  logs and checksums so anyone can rerun it.</p>
+
+  <h2>Working on now</h2>
+  <div id="current"><div class="card meta">Loading…</div></div>
+
+  <h2>Results</h2>
+  <div id="results"></div>
+
+  <footer class="meta">
+    <span id="updated"></span><br>
+    All work on <a href="https://github.com/capnrob97">github.com/capnrob97</a>.
+    Code written with AI assistance; see each repository's README for who did what.
+  </footer>
+</main>
+
+<script>
+  // Builds everything with textContent, so nothing in status.json can inject HTML.
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+  function safeLink(url, label) {
+    // Only links to GitHub are shown.
+    if (typeof url !== "string" || !url.startsWith("https://github.com/")) return null;
+    const a = el("a", "", label);
+    a.href = url; a.rel = "noopener";
+    return a;
+  }
+  function fmtDate(s) {
+    const d = new Date(s);
+    return isNaN(d) ? "" : d.toLocaleDateString("en-US",
+      { year: "numeric", month: "long", day: "numeric" });
+  }
+
+  function render(data) {
+    const cur = data.current || {};
+    const box = document.getElementById("current");
+    box.replaceChildren();
+    const c = el("div", "card");
+    const state = String(cur.state || "planning").toLowerCase();
+    c.append(el("span", "badge " + state, state));
+    c.append(el("h3", "", cur.title || ""));
+    c.append(el("p", "", cur.summary || ""));
+    if (cur.progress) c.append(el("div", "progress", cur.progress));
+    if (cur.started) c.append(el("div", "meta", "Started " + fmtDate(cur.started + "T12:00")));
+    box.append(c);
+
+    const list = document.getElementById("results");
+    list.replaceChildren();
+    for (const r of data.results || []) {
+      const card = el("div", "card");
+      const row = el("div", "row");
+      row.append(el("h3", "", r.title || ""), el("span", "value", r.value || ""));
+      card.append(row);
+      if (r.date) card.append(el("div", "meta", "Published " + fmtDate(r.date + "T12:00")));
+      card.append(el("p", "", r.summary || ""));
+      if (r.note) card.append(el("p", "note", r.note));
+      const links = el("div", "links");
+      const tag = String(r.release || "").split("/tag/")[1] || "";
+      for (const [u, label] of [[r.repo, "Repository"], [r.release, ("Release " + tag).trim()]]) {
+        const a = safeLink(u, label);
+        if (a) links.append(a);
+      }
+      card.append(links);
+      list.append(card);
+    }
+    if (data.updated) document.getElementById("updated").textContent =
+      "Last updated " + new Date(data.updated).toLocaleString("en-US",
+        { dateStyle: "long", timeStyle: "short" }) + ".";
+  }
+
+  fetch("status.json", { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(render)
+    .catch(() => {
+      document.getElementById("current").replaceChildren(
+        el("div", "card error", "Couldn't load status.json."));
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "updated": "2026-12-22T18:00:00-05:00",
+  "current": {
+    "title": "Choosing the next problem",
+    "state": "planning",
+    "summary": "The Erdős box problem for sizes 4 and 5 is published. Next up is picking an open problem from the leapsinbounds.org list, and writing Lean proofs of the simpler parts of the box result.",
+    "progress": "",
+    "started": "2026-12-22"
+  },
+  "results": [
+    {
+      "title": "Erdős box problem, sizes 4 and 5",
+      "value": "49 and 88",
+      "date": "2026-12-22",
+      "summary": "The most cells of an n × n × n cube you can fill without any box having all 8 corners filled. For size 4 the answer is 49, which corrects the 47 in a 2020 paper (its Table 1 adds 3 + 4 + 4 + 4 as 19). For size 5 the answer is 88, a new result: 91 or more is ruled out by counting, and 90 and 89 by complete computer searches.",
+      "repo": "https://github.com/capnrob97/erdos-box-5x5x5",
+      "release": "https://github.com/capnrob97/erdos-box-5x5x5/releases/tag/v1.0",
+      "note": "Not yet checked by anyone outside this project."
+    },
+    {
+      "title": "Zarankiewicz problem, 14 × 14 grid",
+      "value": "129",
+      "date": "2026-12-21",
+      "summary": "An independent computer check that no 14 × 14 grid with 130 filled cells has no 4 rows and 4 columns whose 16 crossing cells are all filled, confirming Moshe Barak's value of 129.",
+      "repo": "https://github.com/capnrob97/zarankiewicz-14x14",
+      "release": "https://github.com/capnrob97/zarankiewicz-14x14/releases/tag/v1.0",
+      "note": "Accepted by leapsinbounds.org as independent confirmation."
+    },
+    {
+      "title": "Zarankiewicz problem, 13 × 14 grid",
+      "value": "122",
+      "date": "2026-12-19",
+      "summary": "The most cells of a 13 × 14 grid you can fill without 4 rows and 4 columns whose 16 crossing cells are all filled is 122. Found independently of Moshe Barak, who published the same value first.",
+      "repo": "https://github.com/capnrob97/zarankiewicz-13x14",
+      "release": "https://github.com/capnrob97/zarankiewicz-13x14/releases/tag/v1.0",
+      "note": ""
+    }
+  ]
+}

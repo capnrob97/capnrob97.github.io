@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Robert Foster: open math problems with home AI</title>
+<title>Math Factory: open math problems with home AI</title>
 <style>
   :root {
     --bg: #f7f5f0; --card: #ffffff; --ink: #1f2328; --muted: #5d6470;
@@ -17,6 +17,8 @@
   body { margin: 0; background: var(--bg); color: var(--ink);
          font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; }
   main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  .brand { text-align: center; font: 700 2.6rem/1.1 system-ui, sans-serif;
+           letter-spacing: .04em; margin: 0 0 36px; color: var(--accent); }
   h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
   .lede { color: var(--muted); margin: 0 0 40px; }
   h2 { font: 600 0.8rem/1 system-ui, sans-serif; letter-spacing: .12em;
@@ -47,8 +49,9 @@
 </head>
 <body>
 <main>
+  <div class="brand">Math Factory</div>
   <h1>Open math problems with home AI</h1>
-  <p class="lede">Robert Foster works on open problems in combinatorics using Claude and a local
+  <p class="lede">Robert Foster works on open problems in mathematics using Claude and a local
   agent, Clyde, running on a home DGX Spark. Every result is published with its code,
   logs and checksums so anyone can rerun it.</p>
 

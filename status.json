@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T20:45:00-05:00",
+  "updated": "2026-12-23T08:00:00-05:00",
   "current": {
     "title": "Erdős box problem, size 4: a proof by hand, checked in Lean",
-    "state": "planning",
-    "summary": "The answer for the 4 × 4 × 4 cube is 49, found earlier by a complete computer search. A short counting argument now seems to prove it by hand, with no search. Next: test that argument against the search data, then write a Lean proof that machine-checks every step.",
-    "progress": "",
-    "started": "2026-12-22"
+    "state": "running",
+    "summary": "The answer for the 4 × 4 × 4 cube is 49, found earlier by a complete computer search. A short counting argument proves it by hand, with no search: counting pairs of filled cells caps the total at 50, and an odd/even argument rules out 50. Clyde is writing a Lean proof that machine-checks every step, along with 88 ≤ answer ≤ 90 for size 5.",
+    "progress": "Stage 1 of 4 done: the 49-cell and 88-cell example cubes are verified in Lean.",
+    "started": "2026-12-23"
   },
   "results": [
     {

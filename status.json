@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T14:28:22-05:00",
+  "updated": "2026-12-23T16:45:32-05:00",
   "current": {
-    "title": "Choosing the next problem",
-    "state": "planning",
-    "summary": "Looking for a stronger problem: one that matters to working mathematicians, whose full proof can be checked in Lean, and that nobody has already checked. We are comparing candidates now.",
-    "progress": "",
+    "title": "An exact formula for boxes in tall blocks",
+    "state": "running",
+    "summary": "How many cells of a tall block can you fill without filling all 8 corners of any box? We have a draft proof of an exact formula for many tall blocks. Clyde is now working on checking it in Lean.",
+    "progress": "Lean stage 1 of 4 started",
     "started": "2026-12-23"
   },
   "results": [

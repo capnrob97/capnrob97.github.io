@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Math Factory: open math problems with home AI</title>
+<title>Math Factory: solving open math problems with Claude and local AI agents</title>
 <style>
   :root {
     --bg: #f7f5f0; --card: #ffffff; --ink: #1f2328; --muted: #5d6470;
@@ -19,8 +19,8 @@
   main { max-width: 1080px; margin: 0 auto; padding: 48px 20px 64px; }
   .brand { text-align: center; font: 700 2.6rem/1.1 system-ui, sans-serif;
            letter-spacing: .04em; margin: 0 0 36px; color: var(--accent); }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
-  .lede { color: var(--muted); margin: 0 0 40px; max-width: 860px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; text-align: center; }
+  .lede { color: var(--muted); margin: 0 auto 40px; max-width: 860px; text-align: center; }
   #results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   #results .card { margin-bottom: 0; display: flex; flex-direction: column; }
   #results .card .links { margin-top: auto; padding-top: 12px; }
@@ -54,7 +54,7 @@
 <body>
 <main>
   <div class="brand">Math Factory</div>
-  <h1>Open math problems with home AI</h1>
+  <h1>Solving open math problems with Claude and local AI agents</h1>
   <p class="lede">Robert Foster works on open problems in mathematics using Claude and a local
   agent, Clyde, running on a home DGX Spark. Every result is published with its code,
   logs and checksums so anyone can rerun it.</p>

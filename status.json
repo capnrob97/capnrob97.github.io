@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T14:24:57-05:00",
+  "updated": "2026-12-23T14:28:22-05:00",
   "current": {
-    "title": "Preparing the box proof for a Lean registry",
+    "title": "Choosing the next problem",
     "state": "planning",
-    "summary": "Getting the Lean proof of the size-4 box problem ready to submit to Palomar, a public registry of machine-checked proofs. The files need to be rearranged to fit its format. After that comes choosing the next problem, ideally one whose answer can be fully checked in Lean.",
+    "summary": "Looking for a stronger problem: one that matters to working mathematicians, whose full proof can be checked in Lean, and that nobody has already checked. We are comparing candidates now.",
     "progress": "",
     "started": "2026-12-23"
   },

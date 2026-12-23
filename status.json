@@ -1,13 +1,22 @@
 {
-  "updated": "2026-12-22T19:00:00-05:00",
+  "updated": "2026-12-22T20:45:00-05:00",
   "current": {
-    "title": "Erdős Problem 292: three Lean proofs",
-    "state": "running",
-    "summary": "Call a number n good if 1 can be written as a sum of fractions 1/m with different denominators, the largest being n (for example 1 = 1/2 + 1/3 + 1/6, so 6 is good). Clyde is writing machine-checked Lean proofs of three known facts: if n is good so is 2n, the product of two good numbers is good, and no prime power is good. The statements come from Google DeepMind's Formal Conjectures collection.",
-    "progress": "Setting up the Lean project.",
+    "title": "Erdős box problem, size 4: a proof by hand, checked in Lean",
+    "state": "planning",
+    "summary": "The answer for the 4 × 4 × 4 cube is 49, found earlier by a complete computer search. A short counting argument now seems to prove it by hand, with no search. Next: test that argument against the search data, then write a Lean proof that machine-checks every step.",
+    "progress": "",
     "started": "2026-12-22"
   },
   "results": [
+    {
+      "title": "Erdős Problem 292: three Lean proofs",
+      "value": "Lean",
+      "date": "2026-12-22",
+      "summary": "Call n good if 1 is a sum of fractions 1/m with different denominators, the largest being n (for example 1 = 1/2 + 1/3 + 1/6, so 6 is good). Machine-checked Lean proofs of three known facts: if n > 1 is good so is 2n (van Doorn), the product of two good numbers is good (Straus), and no prime power is good. The statements come from Google DeepMind's Formal Conjectures collection. A readable PDF is included.",
+      "repo": "https://github.com/capnrob97/erdos-292-lean",
+      "release": "https://github.com/capnrob97/erdos-292-lean/releases/tag/v1.0",
+      "note": "Known results; the new part is the verified Lean proof."
+    },
     {
       "title": "Erdős box problem, sizes 4 and 5",
       "value": "49 and 88",

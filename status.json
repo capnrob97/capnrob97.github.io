@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T17:32:15-05:00",
+  "updated": "2026-12-23T17:34:50-05:00",
   "current": {
     "title": "An exact formula for boxes in tall blocks",
     "state": "running",
     "summary": "How many cells of a tall block can you fill without filling all 8 corners of any box? We have a draft proof of an exact formula for many tall blocks. Clyde is now working on checking it in Lean.",
-    "progress": "Lean stage 1 of 4: 3 of 5 steps written, not yet checked",
+    "progress": "Lean stage 1 of 4: 3 of 5 steps written, not yet checked (updated Dec 23, 2026, 5:34 PM ET)",
     "started": "2026-12-23"
   },
   "results": [

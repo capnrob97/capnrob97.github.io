@@ -7,11 +7,11 @@
 <style>
   :root {
     --bg: #f7f5f0; --card: #ffffff; --ink: #1f2328; --muted: #5d6470;
-    --line: #e3dfd6; --accent: #2457a6; --live: #1a7f4b; --plan: #9a6700;
+    --line: #e3dfd6; --accent: #2457a6; --live: #1a7f4b; --plan: #9a6700; --private: #c62828;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #15171a; --card: #1e2125; --ink: #e8e6e1; --muted: #a0a6b0;
-            --line: #33373d; --accent: #7aa7ec; --live: #4cc38a; --plan: #e0b44c; }
+            --line: #33373d; --accent: #7aa7ec; --live: #4cc38a; --plan: #e0b44c; --private: #ff6b6b; }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink);
@@ -41,6 +41,8 @@
   .badge.running { color: var(--live); }
   .badge.planning, .badge.paused { color: var(--plan); }
   .badge.checking { color: var(--accent); }
+  .badge.private { color: #fff; background: #c62828; border-color: #c62828; }
+  .card.private { border-color: var(--private); }
   .progress { font: 0.95rem/1.5 system-ui, sans-serif; margin-top: 10px; }
   .note { font-style: italic; color: var(--muted); margin: 8px 0 0; }
   .links { margin-top: 12px; font: 0.95rem/1 system-ui, sans-serif; }
@@ -61,6 +63,8 @@
 
   <h2>Working on now</h2>
   <div id="current"><div class="card meta">Loading…</div></div>
+
+  <div id="waiting"></div>
 
   <h2>Results</h2>
   <div id="results"></div>
@@ -105,6 +109,19 @@
     if (cur.progress) c.append(el("div", "progress", cur.progress));
     if (cur.started) c.append(el("div", "meta", "Started " + fmtDate(cur.started + "T12:00")));
     box.append(c);
+
+    // Finished projects whose repository is still private, waiting for review.
+    const wait = document.getElementById("waiting");
+    wait.replaceChildren();
+    if ((data.waiting || []).length) wait.append(el("h2", "", "Finished, waiting for review"));
+    for (const w of data.waiting || []) {
+      const card = el("div", "card private");
+      card.append(el("span", "badge private", "Private"));
+      card.append(el("h3", "", w.title || ""));
+      card.append(el("p", "", w.summary || ""));
+      if (w.date) card.append(el("div", "meta", "Ready for review since " + fmtDate(w.date + "T12:00")));
+      wait.append(card);
+    }
 
     const list = document.getElementById("results");
     list.replaceChildren();

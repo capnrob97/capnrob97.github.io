@@ -23,7 +23,7 @@ def check_date(s, where):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s or ""):
         problems.append(f"{where}: date must look like 2026-12-22")
 
-allowed = set(data) - {"updated", "current", "results"}
+allowed = set(data) - {"updated", "current", "results", "waiting"}
 if allowed:
     problems.append(f"top level: unexpected keys {sorted(allowed)}")
 
@@ -43,6 +43,24 @@ else:
         problems.append("current: 'state' must be running, checking, planning or paused")
     if cur.get("started"):
         check_date(cur["started"], "current")
+
+waiting = data.get("waiting", [])
+if not isinstance(waiting, list):
+    problems.append("'waiting' must be a list")
+    waiting = []
+for i, x in enumerate(waiting):
+    w = f"waiting[{i}]"
+    if not isinstance(x, dict):
+        problems.append(f"{w}: must be an object")
+        continue
+    need_str(x, "title", w)
+    need_str(x, "summary", w)
+    check_date(x.get("date", ""), w)
+    # Still private: no links, repository names or result values here.
+    if set(x) - {"title", "summary", "date"}:
+        problems.append(f"{w}: only title, summary and date are allowed")
+    if "github.com" in json.dumps(x):
+        problems.append(f"{w}: no links while the project is private")
 
 res = data.get("results")
 if not isinstance(res, list):

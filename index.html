@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Math Factory: solving open math problems with Claude Code and local AI</title>
+<meta name="description" content="Math Factory: Robert Foster's project on open problems in mathematics, worked on with Claude Code and local AI. New results are added as they are finished, with code, logs and Lean proofs on GitHub.">
+<link rel="canonical" href="https://capnrob97.github.io/">
+<link rel="alternate" type="application/json" href="status.json" title="Results and current work as data">
 <style>
   :root {
     --bg: #f7f5f0; --card: #ffffff; --ink: #1f2328; --muted: #5d6470;
@@ -67,7 +70,37 @@
   <div id="waiting"></div>
 
   <h2>Results</h2>
-  <div id="results"></div>
+  <div id="results">
+    <!-- results:start -->
+    <div class="card">
+      <div class="row"><h3>Erdős box problem, sizes 4 and 5</h3><span class="value">49 and 88</span></div>
+      <div class="meta">Published December 23, 2026</div>
+      <p>The most cells of an n × n × n cube you can fill without any box having all 8 corners filled. Size 4 is exactly 49, proved by a short counting argument and machine-checked in Lean; this corrects the 47 in a 2020 paper. Size 5 is 88, a new result: 91 or more is ruled out by counting (checked in Lean), and 90 and 89 by complete computer searches. Includes a 3-page proof and a version with the Lean code.</p>
+      <p class="note">Size 4 fully checked in Lean. Not yet checked by anyone outside this project.</p>
+      <div class="links"><a href="https://github.com/capnrob97/erdos-box-5x5x5" rel="noopener">Repository</a><a href="https://github.com/capnrob97/erdos-box-5x5x5/releases/tag/v1.1" rel="noopener">Release v1.1</a></div>
+    </div>
+    <div class="card">
+      <div class="row"><h3>Erdős Problem 292: three Lean proofs</h3><span class="value">Lean</span></div>
+      <div class="meta">Published December 22, 2026</div>
+      <p>Call n good if 1 is a sum of fractions 1/m with different denominators, the largest being n (for example 1 = 1/2 + 1/3 + 1/6, so 6 is good). Machine-checked Lean proofs of three known facts: if n &gt; 1 is good so is 2n (van Doorn), the product of two good numbers is good (Straus), and no prime power is good. The statements come from Google DeepMind&#x27;s Formal Conjectures collection. Includes a 3-page proof in plain mathematics and a version with the Lean code.</p>
+      <p class="note">Known results; the new part is the verified Lean proof.</p>
+      <div class="links"><a href="https://github.com/capnrob97/erdos-292-lean" rel="noopener">Repository</a><a href="https://github.com/capnrob97/erdos-292-lean/releases/tag/v1.1" rel="noopener">Release v1.1</a></div>
+    </div>
+    <div class="card">
+      <div class="row"><h3>Zarankiewicz problem, 14 × 14 grid</h3><span class="value">129</span></div>
+      <div class="meta">Published December 21, 2026</div>
+      <p>An independent computer check that no 14 × 14 grid with 130 filled cells has no 4 rows and 4 columns whose 16 crossing cells are all filled, confirming Moshe Barak&#x27;s value of 129.</p>
+      <p class="note">Accepted by leapsinbounds.org as independent confirmation.</p>
+      <div class="links"><a href="https://github.com/capnrob97/zarankiewicz-14x14" rel="noopener">Repository</a><a href="https://github.com/capnrob97/zarankiewicz-14x14/releases/tag/v1.0" rel="noopener">Release v1.0</a></div>
+    </div>
+    <div class="card">
+      <div class="row"><h3>Zarankiewicz problem, 13 × 14 grid</h3><span class="value">122</span></div>
+      <div class="meta">Published December 19, 2026</div>
+      <p>The most cells of a 13 × 14 grid you can fill without 4 rows and 4 columns whose 16 crossing cells are all filled is 122. Found independently of Moshe Barak, who published the same value first.</p>
+      <div class="links"><a href="https://github.com/capnrob97/zarankiewicz-13x14" rel="noopener">Repository</a><a href="https://github.com/capnrob97/zarankiewicz-13x14/releases/tag/v1.0" rel="noopener">Release v1.0</a></div>
+    </div>
+    <!-- results:end -->
+  </div>
 
   <footer class="meta">
     <span id="updated"></span><br>

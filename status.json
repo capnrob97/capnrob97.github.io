@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-24T11:36:03-05:00",
+  "updated": "2026-12-24T12:02:27-05:00",
+  "queue": [
+    {
+      "title": "Boxes in middle-sized blocks",
+      "summary": "The most cells you can fill without filling all 8 corners of any box, for blocks such as 4 × 4 × 5 and 4 × 5 × 5. These lie between the cubes we have solved and the tall blocks our formula covers."
+    },
+    {
+      "title": "The 6 × 6 × 6 cube",
+      "summary": "The same question for the next cube, after our answers of 49 for size 4 and 88 for size 5. A long-term goal, likely to need very large searches."
+    }
+  ],
   "current": {
     "title": "Boxes in tall blocks: the bases our formula misses",
     "state": "running",

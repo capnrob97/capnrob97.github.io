@@ -47,6 +47,9 @@
   .badge.checking { color: var(--accent); }
   .badge.private { color: #fff; background: #c62828; border-color: #c62828; }
   .card.private { border-color: var(--private); }
+  .queue { margin: 0; padding-left: 1.4em; }
+  .queue li + li { margin-top: 10px; }
+  .queue strong { display: block; }
   .progress { font: 0.95rem/1.5 system-ui, sans-serif; margin-top: 10px; }
   .note { font-style: italic; color: var(--muted); margin: 8px 0 0; }
   .links { margin-top: 12px; font: 0.95rem/1 system-ui, sans-serif; }
@@ -64,6 +67,8 @@
   <p class="lede">Robert Foster's <strong style="color: var(--accent)">Math Factory</strong> works largely autonomously on open problems in
   mathematics, using Claude Code and a local agent, Clyde, running on a home DGX Spark.
   Every result is published with its code, logs and checksums so anyone can rerun it.</p>
+
+  <div id="queue"></div>
 
   <h2>Working on now</h2>
   <div id="current"><div class="card meta">Loading…</div></div>
@@ -150,6 +155,21 @@
     if (cur.progress) c.append(el("div", "progress", cur.progress));
     if (cur.started) c.append(el("div", "meta", "Started " + fmtDate(cur.started + "T12:00")));
     box.append(c);
+
+    // Problems waiting their turn, in order.
+    const queue = document.getElementById("queue");
+    queue.replaceChildren();
+    if ((data.queue || []).length) {
+      const items = el("ol", "queue");
+      for (const q of data.queue) {
+        const li = el("li");
+        li.append(el("strong", "", q.title || ""), el("span", "", q.summary || ""));
+        items.append(li);
+      }
+      const qc = el("div", "card");
+      qc.append(items);
+      queue.append(el("h2", "", "Up next"), qc);
+    }
 
     // Finished projects whose repository is still private, waiting for review.
     const wait = document.getElementById("waiting");

@@ -23,7 +23,7 @@ def check_date(s, where):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s or ""):
         problems.append(f"{where}: date must look like 2026-12-22")
 
-allowed = set(data) - {"updated", "current", "results", "waiting"}
+allowed = set(data) - {"updated", "current", "results", "waiting", "queue"}
 if allowed:
     problems.append(f"top level: unexpected keys {sorted(allowed)}")
 
@@ -61,6 +61,20 @@ for i, x in enumerate(waiting):
         problems.append(f"{w}: only title, summary and date are allowed")
     if "github.com" in json.dumps(x):
         problems.append(f"{w}: no links while the project is private")
+
+queue = data.get("queue", [])
+if not isinstance(queue, list):
+    problems.append("'queue' must be a list")
+    queue = []
+for i, x in enumerate(queue):
+    w = f"queue[{i}]"
+    if not isinstance(x, dict):
+        problems.append(f"{w}: must be an object")
+        continue
+    need_str(x, "title", w)
+    need_str(x, "summary", w)
+    if set(x) - {"title", "summary"}:
+        problems.append(f"{w}: only title and summary are allowed")
 
 res = data.get("results")
 if not isinstance(res, list):

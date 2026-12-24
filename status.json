@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:05:30-05:00",
+  "updated": "2026-12-24T08:35:42-05:00",
   "current": {
     "title": "Boxes in tall blocks with small bases",
     "state": "running",
@@ -8,6 +8,15 @@
     "started": "2026-12-24"
   },
   "results": [
+    {
+      "title": "Boxes in tall blocks: an exact formula",
+      "value": "c·(b + C(a,2)) + C(a,2)·C(b,2)",
+      "date": "2026-12-24",
+      "summary": "The most cells of an a × b × c block you can fill without any box having all 8 corners filled. For many tall blocks we give the exact answer; for example, 144 for a 3 × 4 × 18 block. The formula also works in any number of dimensions. Every theorem is proved in Lean. The flat case is a 1956 result; we have not found the formula for three or more dimensions in the literature, but our search was limited. Includes a 4-page proof and a version with the Lean code.",
+      "repo": "https://github.com/capnrob97/erdos-box-tall-blocks",
+      "release": "https://github.com/capnrob97/erdos-box-tall-blocks/releases/tag/v1.0",
+      "note": "All six theorems fully checked in Lean. Not yet checked by anyone outside this project."
+    },
     {
       "title": "Erdős box problem, sizes 4 and 5",
       "value": "49 and 88",

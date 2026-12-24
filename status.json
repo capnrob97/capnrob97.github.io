@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T11:27:56-05:00",
+  "updated": "2026-12-24T11:30:44-05:00",
   "current": {
     "title": "Boxes in tall blocks: the bases our formula misses",
     "state": "running",
     "summary": "How many cells of a tall block can you fill without filling all 8 corners of any box? Our main formula misses seven small bases with sides up to 7. The exact answers for six of them are now proved in Lean, for all heights from a certain point on. The last one is 6 × 6.",
-    "progress": "Six of seven bases proved and checked; 6 × 6: starting now (updated Dec 24, 2026, 11:27 AM ET)",
+    "progress": "Six of seven bases proved and checked; 6 × 6: 0 of 8 steps accepted by Lean, final check still to come (updated Dec 24, 2026, 11:30 AM ET)",
     "started": "2026-12-24"
   },
   "results": [

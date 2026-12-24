@@ -1,20 +1,16 @@
 {
-  "updated": "2026-12-24T13:40:20-05:00",
+  "updated": "2026-12-24T13:45:57-05:00",
   "queue": [
-    {
-      "title": "Boxes in middle-sized blocks",
-      "summary": "The most cells you can fill without filling all 8 corners of any box, for blocks such as 4 × 4 × 5 and 4 × 5 × 5. These lie between the cubes we have solved and the tall blocks our formula covers."
-    },
     {
       "title": "The 6 × 6 × 6 cube",
       "summary": "The same question for the next cube, after our answers of 49 for size 4 and 88 for size 5. A long-term goal, likely to need very large searches."
     }
   ],
   "current": {
-    "title": "Boxes in tall blocks: the bases our formula misses",
-    "state": "checking",
-    "summary": "How many cells of a tall block can you fill without filling all 8 corners of any box? Our main formula misses seven small bases with sides up to 7. The exact answers for all seven are now proved in Lean, for all heights from a certain point on. We are preparing them for release.",
-    "progress": "All seven bases proved and checked in Lean; preparing the release (updated Dec 24, 2026, 1:40 PM ET)",
+    "title": "Boxes in middle-sized blocks and the 6 × 6 × 6 cube",
+    "summary": "How many cells of a block can you fill without filling all 8 corners of any box? We know the answer for cubes up to size 5 and for many tall blocks. Now we are working on the sizes in between, such as 4 × 4 × 5. Good limits there also help with the 6 × 6 × 6 cube.",
+    "state": "running",
+    "progress": "Lean stage 1: started, general limits and first exact answers (updated Dec 24, 2026, 1:45 PM ET)",
     "started": "2026-12-24"
   },
   "results": [

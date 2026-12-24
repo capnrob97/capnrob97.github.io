@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T04:29:22-05:00",
+  "updated": "2026-12-24T04:32:17-05:00",
   "current": {
     "title": "An exact formula for boxes in tall blocks",
-    "state": "checking",
-    "summary": "How many cells of a tall block can you fill without filling all 8 corners of any box? We have an exact formula for many tall blocks, with every step proved in Lean. Next we search for earlier work and prepare the release.",
-    "progress": "All 4 Lean stages proved and checked. Preparing the write-up (updated Dec 24, 2026, 4:29 AM ET)",
+    "state": "running",
+    "summary": "How many cells of a tall block can you fill without filling all 8 corners of any box? We have an exact formula for many tall blocks, with every step proved in Lean. Now we are working on small bases that the formula misses, such as 3 × 3 and 4 × 4.",
+    "progress": "Main formula proved and checked. Small bases: Lean proof of 7 steps, starting soon (updated Dec 24, 2026, 4:32 AM ET)",
     "started": "2026-12-23"
   },
   "results": [

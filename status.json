@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:51:05-05:00",
+  "updated": "2026-12-24T13:51:15-05:00",
   "queue": [
     {
       "title": "The 6 × 6 × 6 cube",
@@ -58,13 +58,6 @@
       "repo": "https://github.com/capnrob97/zarankiewicz-13x14",
       "release": "https://github.com/capnrob97/zarankiewicz-13x14/releases/tag/v1.0",
       "note": ""
-    }
-  ],
-  "waiting": [
-    {
-      "title": "Boxes in tall blocks: the small bases our formula misses",
-      "summary": "An addition to our tall-blocks result. Finished and proved in Lean. It is waiting for Rob's approval before it becomes public.",
-      "date": "2026-12-24"
     }
   ]
 }

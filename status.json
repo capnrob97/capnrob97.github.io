@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T20:30:10-05:00",
+  "updated": "2026-12-25T20:37:16-05:00",
   "queue": [],
   "current": {
     "title": "Boxes in middle-sized blocks and the 6 × 6 × 6 cube",
     "summary": "How many cells of a block can you fill without filling all 8 corners of any box? We know the answer for cubes up to size 5 and for many tall blocks. Now we are working on the sizes in between. Nine of them, such as 4 × 4 × 7 and 4 × 5 × 5, are proved in Lean. Good limits there also help with the 6 × 6 × 6 cube.",
     "state": "running",
-    "progress": "Lean stage 8: 13 of 17 steps accepted by Lean, final check still to come (updated Dec 25, 2026, 8:30 PM ET)",
+    "progress": "Lean stage 8: 13 of 17 steps accepted by Lean, final check still to come (updated Dec 25, 2026, 8:37 PM ET)",
     "started": "2026-12-24"
   },
   "results": [

@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T15:12:28-05:00",
+  "updated": "2026-12-28T15:12:53-05:00",
   "queue": [],
   "current": {
-    "title": "Boxes in middle-sized blocks and the 6 × 6 × 6 cube",
-    "summary": "How many cells of a block can you fill without filling all 8 corners of any box? We know the answer for cubes up to size 5 and for many tall blocks. Now we are working on the sizes in between. Twelve of them, such as 4 × 5 × 6 and 4 × 5 × 7, are proved in Lean. Good limits there also help with the 6 × 6 × 6 cube. Clyde, a local AI agent, writes the Lean proofs. Bonnie, a second local AI agent, writes and runs computer searches for more sizes, and helps with the Lean proofs.",
-    "state": "checking",
-    "progress": "All proofs and searches are finished, and the finished package passed its last full check. It is waiting for approval (updated Dec 28, 2026, 3:05 PM ET)",
-    "started": "2026-12-24"
+    "title": "A paper on the box problem",
+    "summary": "The exact answers for small, thin and tall blocks are now public, with their Lean proofs (see Results). Next we are writing one paper that puts everything together, and preparing the Lean proofs for a public proof library. After that we choose the next problem.",
+    "state": "planning",
+    "progress": "The release is public. Preparing the proofs for the library and the last changes to the paper (updated Dec 28, 2026, 3:12 PM ET)",
+    "started": "2026-12-28"
   },
   "results": [
     {
@@ -64,11 +64,5 @@
       "note": ""
     }
   ],
-  "waiting": [
-    {
-      "title": "Boxes in blocks: new exact answers",
-      "summary": "The Lean proofs and the computer searches are finished and fully checked. The release is ready and is waiting for Rob's approval.",
-      "date": "2026-12-28"
-    }
-  ]
+  "waiting": []
 }

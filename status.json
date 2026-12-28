@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28T14:33:31-05:00",
+  "updated": "2026-12-28T15:05:52-05:00",
   "queue": [],
   "current": {
     "title": "Boxes in middle-sized blocks and the 6 × 6 × 6 cube",
     "summary": "How many cells of a block can you fill without filling all 8 corners of any box? We know the answer for cubes up to size 5 and for many tall blocks. Now we are working on the sizes in between. Twelve of them, such as 4 × 5 × 6 and 4 × 5 × 7, are proved in Lean. Good limits there also help with the 6 × 6 × 6 cube. Clyde, a local AI agent, writes the Lean proofs. Bonnie, a second local AI agent, writes and runs computer searches for more sizes, and helps with the Lean proofs.",
     "state": "checking",
-    "progress": "All proofs are finished. All computer searches for the release have been run again from a clean start, and the two separate programs agree. Now the finished package gets its last full check (updated Dec 28, 2026, 2:33 PM ET)",
+    "progress": "All proofs and searches are finished, and the finished package passed its last full check. It is waiting for approval (updated Dec 28, 2026, 3:05 PM ET)",
     "started": "2026-12-24"
   },
   "results": [
@@ -53,6 +53,13 @@
       "repo": "https://github.com/capnrob97/zarankiewicz-13x14",
       "release": "https://github.com/capnrob97/zarankiewicz-13x14/releases/tag/v1.0",
       "note": ""
+    }
+  ],
+  "waiting": [
+    {
+      "title": "Boxes in blocks: new exact answers",
+      "summary": "The Lean proofs and the computer searches are finished and fully checked. The release is ready and is waiting for Rob's approval.",
+      "date": "2026-12-28"
     }
   ]
 }

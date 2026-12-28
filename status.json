@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28T15:12:53-05:00",
+  "updated": "2026-12-28T16:51:34-05:00",
   "queue": [],
   "current": {
     "title": "A paper on the box problem",
     "summary": "The exact answers for small, thin and tall blocks are now public, with their Lean proofs (see Results). Next we are writing one paper that puts everything together, and preparing the Lean proofs for a public proof library. After that we choose the next problem.",
     "state": "planning",
-    "progress": "The release is public. Preparing the proofs for the library and the last changes to the paper (updated Dec 28, 2026, 3:12 PM ET)",
+    "progress": "The proofs are being checked by a public proof library, as a private test first. The paper now has its table of links to the proofs (updated Dec 28, 2026, 4:51 PM ET)",
     "started": "2026-12-28"
   },
   "results": [

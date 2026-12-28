@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28T09:09:24-05:00",
+  "updated": "2026-12-28T13:13:29-05:00",
   "queue": [],
   "current": {
     "title": "Boxes in middle-sized blocks and the 6 × 6 × 6 cube",
     "summary": "How many cells of a block can you fill without filling all 8 corners of any box? We know the answer for cubes up to size 5 and for many tall blocks. Now we are working on the sizes in between. Eleven of them, such as 4 × 5 × 6 and 4 × 5 × 7, are proved in Lean. Good limits there also help with the 6 × 6 × 6 cube. Clyde, a local AI agent, writes the Lean proofs. Bonnie, a second local AI agent, writes and runs computer searches for more sizes.",
     "state": "running",
-    "progress": "The formula for a family of thin blocks is proved in Lean. Clyde has cut the memory of two of the largest proof files by about half and is working on a third. Bonnie is splitting two more (updated Dec 28, 2026, 9:09 AM ET)",
+    "progress": "All of the largest proof files have been cut into smaller parts by Clyde and Bonnie, so that they need much less memory. Bonnie also finished the proof for one more size. Now the whole project is being rebuilt and checked (updated Dec 28, 2026, 1:13 PM ET)",
     "started": "2026-12-24"
   },
   "results": [

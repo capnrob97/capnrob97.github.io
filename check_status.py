@@ -92,6 +92,11 @@ for i, r in enumerate(res):
     if r.get("release") and "/releases/tag/" not in r["release"]:
         problems.append(f"{w}: 'release' must point to a /releases/tag/ page")
 
+for i, r in enumerate(res):
+    for k, site in (("paper", "https://hexagonmath.org/"), ("proofs", "https://prove2.me/")):
+        if k in r and not (isinstance(r[k], str) and r[k].startswith(site)):
+            problems.append(f"results[{i}]: '{k}' must be a {site} link")
+
 text = json.dumps(data)
 if re.search(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", text):
     problems.append("an email address appears in the file; remove it")

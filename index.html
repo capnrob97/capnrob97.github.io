@@ -83,7 +83,7 @@
       <div class="meta">Published December 28, 2026</div>
       <p>The most cells of an a × b × c block you can fill without any box having all 8 corners filled. We give the exact answer for every block with sides up to 6, except the 6 × 6 × 6 cube, where it is 144, 145 or 146. Most of these answers are proved in Lean; five rest on computer searches by two separately written programs. For thin blocks we prove exactly when the simple limit is reached, and give an exact formula for a whole family of blocks. We have not found these results in the literature, apart from the known work named in the repository. Includes a 9-page proof and a version with the Lean code.</p>
       <p class="note">All 29 Lean theorems fully checked. Not yet checked by anyone outside this project.</p>
-      <div class="links"><a href="https://github.com/capnrob97/erdos-box-exact-values" rel="noopener">Repository</a><a href="https://github.com/capnrob97/erdos-box-exact-values/releases/tag/v1.0" rel="noopener">Release v1.0</a></div>
+      <div class="links"><a href="https://github.com/capnrob97/erdos-box-exact-values" rel="noopener">Repository</a><a href="https://github.com/capnrob97/erdos-box-exact-values/releases/tag/v1.0" rel="noopener">Release v1.0</a><a href="https://hexagonmath.org/2612.10782" rel="noopener">Paper</a></div>
     </div>
     <div class="card">
       <div class="row"><h3>Boxes in tall blocks: an exact formula and seven small bases</h3><span class="value">c·(b + C(a,2)) + C(a,2)·C(b,2)</span></div>
@@ -138,8 +138,9 @@
     return e;
   }
   function safeLink(url, label) {
-    // Only links to GitHub are shown.
-    if (typeof url !== "string" || !url.startsWith("https://github.com/")) return null;
+    // Only links to these sites are shown.
+    const sites = ["https://github.com/", "https://hexagonmath.org/", "https://prove2.me/"];
+    if (typeof url !== "string" || !sites.some(s => url.startsWith(s))) return null;
     const a = el("a", "", label);
     a.href = url; a.rel = "noopener";
     return a;
@@ -203,7 +204,7 @@
       if (r.note) card.append(el("p", "note", r.note));
       const links = el("div", "links");
       const tag = String(r.release || "").split("/tag/")[1] || "";
-      for (const [u, label] of [[r.repo, "Repository"], [r.release, ("Release " + tag).trim()]]) {
+      for (const [u, label] of [[r.repo, "Repository"], [r.release, ("Release " + tag).trim()], [r.paper, "Paper"], [r.proofs, "Lean proofs"]]) {
         const a = safeLink(u, label);
         if (a) links.append(a);
       }

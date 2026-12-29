@@ -54,6 +54,16 @@
   .links { margin-top: 12px; font: 0.95rem/1 system-ui, sans-serif; }
   .links a { color: var(--accent); margin-right: 18px; text-decoration: none; }
   .links a:hover { text-decoration: underline; }
+  .agents { margin: -16px auto 40px; max-width: 980px; }
+  .agents table { width: 100%; border-collapse: collapse; font: 0.9rem/1.4 system-ui, sans-serif; }
+  .agents th, .agents td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .agents thead th { color: var(--muted); font-weight: 600; }
+  @media (max-width: 700px) {
+    .agents thead { display: none; }
+    .agents tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .agents th, .agents td { display: block; border: 0; padding: 2px 0; }
+    .agents td::before { content: attr(data-l) ": "; color: var(--muted); }
+  }
   footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; }
   footer a { color: var(--accent); }
   .error { color: #b42318; }
@@ -64,9 +74,17 @@
   <div class="brand">Math Factory</div>
   <h1>Solving open math problems with Claude Code and local AI</h1>
   <p class="lede">Robert Foster's <strong style="color: var(--accent)">Math Factory</strong> works largely autonomously on open problems in
-  mathematics, using Claude Code and two local AI agents: Clyde, an OpenClaw agent on a DGX Spark,
-  and Bonnie, a Hermes agent on an Olares One.
+  mathematics, using Claude Code and three local AI agents: Clyde, an OpenClaw agent on a DGX Spark,
+  Bonnie, a Hermes agent on an Olares One, and Floyd, a Hermes agent on a ZimaOS server.
   Every result is published with its code, logs and checksums so anyone can rerun it.</p>
+  <div class="agents"><table>
+    <thead><tr><th>Agent</th><th>Computer</th><th>CPU</th><th>GPU</th><th>Memory</th></tr></thead>
+    <tbody>
+    <tr><th>Clyde</th><td data-l="Computer">DGX Spark</td><td data-l="CPU">NVIDIA GB10, 20&nbsp;Arm&nbsp;cores</td><td data-l="GPU">NVIDIA GB10 (Blackwell)</td><td data-l="Memory">128&nbsp;GB, shared by CPU and GPU</td></tr>
+    <tr><th>Bonnie</th><td data-l="Computer">Olares One</td><td data-l="CPU">Intel Core Ultra 9 275HX, 24&nbsp;cores</td><td data-l="GPU">NVIDIA GeForce RTX 5090 Laptop, 24&nbsp;GB</td><td data-l="Memory">128&nbsp;GB</td></tr>
+    <tr><th>Floyd</th><td data-l="Computer">ZimaOS server</td><td data-l="CPU">AMD Ryzen 7 PRO 8845HS, 8&nbsp;cores</td><td data-l="GPU">NVIDIA RTX PRO 4000 Blackwell, 24&nbsp;GB</td><td data-l="Memory">96&nbsp;GB</td></tr>
+    </tbody>
+  </table></div>
 
   <h2>Working on now</h2>
   <div id="current"><div class="card meta">Loading…</div></div>

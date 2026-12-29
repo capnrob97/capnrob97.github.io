@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28T20:32:43-05:00",
+  "updated": "2026-12-28T20:49:43-05:00",
   "queue": [],
   "current": {
     "title": "A paper on the box problem",
-    "summary": "The exact answers for small, thin and tall blocks are public, with their Lean proofs (see Results). One paper now puts everything together, and the Lean proofs are also in a public proof library. While the paper is being reviewed by the moderators, we are planning the next problem.",
+    "summary": "The exact answers for small, thin and tall blocks are public, with their Lean proofs (see Results). One paper now puts everything together, and the Lean proofs are also in a public proof library. We are planning the next problem.",
     "state": "planning",
-    "progress": "The paper has been submitted and is waiting for the moderators of the preprint site (updated Dec 28, 2026, 8:32 PM ET)",
+    "progress": "The paper is published on Hexagon as hexagon:2612.10782 (updated Dec 28, 2026, 8:49 PM ET)",
     "started": "2026-12-28"
   },
   "results": [

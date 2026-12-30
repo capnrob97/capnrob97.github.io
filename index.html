@@ -68,6 +68,12 @@
   footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; }
   footer a { color: var(--accent); }
   .error { color: #b42318; }
+  .crew { text-align: center; font: 0.95rem/1.9 system-ui, sans-serif; margin: -16px auto 32px; max-width: 980px; }
+  .crew span { white-space: nowrap; margin: 0 10px; }
+  .crew span small { color: var(--muted); font-size: 0.9rem; }
+  .crew details { margin-top: 4px; }
+  .crew summary { cursor: pointer; color: var(--accent); font-size: 0.88rem; }
+  .crew .agents { margin: 10px auto 0; text-align: left; }
 </style>
 </head>
 <body>
@@ -77,6 +83,12 @@
   <p class="lede">Robert Foster's <strong style="color: var(--accent)">Math Factory</strong> works largely autonomously on open problems in
   mathematics, using <strong>Claude Code</strong> and four local AI agents, listed below.
   Every result is published with its code, logs and checksums so anyone can rerun it.</p>
+  <div class="crew">
+    <span><strong>Clyde</strong> <small>DGX Spark</small></span>
+    <span><strong>Bonnie</strong> <small>Olares One</small></span>
+    <span><strong>Floyd</strong> <small>ZimaOS server</small></span>
+    <span><strong>Bugsy</strong> <small>Tiiny AI Pocket Lab</small></span>
+    <details><summary>Show the hardware</summary>
   <div class="agents"><table>
     <thead><tr><th>Agent</th><th>Computer</th><th>CPU</th><th>GPU or NPU</th><th>Memory</th></tr></thead>
     <tbody>
@@ -86,6 +98,8 @@
     <tr><th>Bugsy<small>Hermes agent</small></th><td data-l="Computer">Tiiny AI Pocket Lab runs Qwen4; ZimaOS server runs Hermes</td><td data-l="CPU">Arm, 12&nbsp;cores</td><td data-l="NPU">Built-in NPU (AI processor)</td><td data-l="Memory">80&nbsp;GB, 48&nbsp;GB of it for the NPU</td></tr>
     </tbody>
   </table></div>
+    </details>
+  </div>
 
   <h2>Working on now</h2>
   <div id="current"><div class="card meta">Loading…</div></div>

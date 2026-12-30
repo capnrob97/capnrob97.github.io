@@ -57,6 +57,7 @@
   .agents { margin: -16px auto 40px; max-width: 980px; }
   .agents table { width: 100%; border-collapse: collapse; font: 0.9rem/1.4 system-ui, sans-serif; }
   .agents th, .agents td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .agents small { display: block; font-size: 0.8rem; font-weight: 400; color: var(--muted); white-space: nowrap; }
   .agents thead th { color: var(--muted); font-weight: 600; }
   @media (max-width: 700px) {
     .agents thead { display: none; }
@@ -74,15 +75,14 @@
   <div class="brand">Math Factory</div>
   <h1>Solving open math problems with Claude Code and local AI</h1>
   <p class="lede">Robert Foster's <strong style="color: var(--accent)">Math Factory</strong> works largely autonomously on open problems in
-  mathematics, using <strong>Claude Code</strong> and three local AI agents: <strong>Clyde</strong>, an OpenClaw agent on a DGX Spark,
-  <strong>Bonnie</strong>, a Hermes agent on an Olares One, and <strong>Floyd</strong>, a Hermes agent on a ZimaOS server.
+  mathematics, using <strong>Claude Code</strong> and three local AI agents, listed below.
   Every result is published with its code, logs and checksums so anyone can rerun it.</p>
   <div class="agents"><table>
     <thead><tr><th>Agent</th><th>Computer</th><th>CPU</th><th>GPU</th><th>Memory</th></tr></thead>
     <tbody>
-    <tr><th>Clyde</th><td data-l="Computer">DGX Spark</td><td data-l="CPU">NVIDIA GB10, 20&nbsp;Arm&nbsp;cores</td><td data-l="GPU">NVIDIA GB10 (Blackwell)</td><td data-l="Memory">128&nbsp;GB, shared by CPU and GPU</td></tr>
-    <tr><th>Bonnie</th><td data-l="Computer">Olares One</td><td data-l="CPU">Intel Core Ultra 9 275HX, 24&nbsp;cores</td><td data-l="GPU">NVIDIA GeForce RTX 5090 Laptop, 24&nbsp;GB</td><td data-l="Memory">Upgraded to 128&nbsp;GB</td></tr>
-    <tr><th>Floyd</th><td data-l="Computer">ZimaOS server</td><td data-l="CPU">AMD Ryzen 7 PRO 8845HS, 8&nbsp;cores</td><td data-l="GPU">NVIDIA RTX PRO 4000 Blackwell, 24&nbsp;GB</td><td data-l="Memory">96&nbsp;GB</td></tr>
+    <tr><th>Clyde<small>OpenClaw agent</small></th><td data-l="Computer">DGX Spark</td><td data-l="CPU">NVIDIA GB10, 20&nbsp;Arm&nbsp;cores</td><td data-l="GPU">NVIDIA GB10 (Blackwell)</td><td data-l="Memory">128&nbsp;GB, shared by CPU and GPU</td></tr>
+    <tr><th>Bonnie<small>Hermes agent</small></th><td data-l="Computer">Olares One</td><td data-l="CPU">Intel Core Ultra 9 275HX, 24&nbsp;cores</td><td data-l="GPU">NVIDIA GeForce RTX 5090 Laptop, 24&nbsp;GB</td><td data-l="Memory">Upgraded to 128&nbsp;GB</td></tr>
+    <tr><th>Floyd<small>Hermes agent</small></th><td data-l="Computer">ZimaOS server</td><td data-l="CPU">AMD Ryzen 7 PRO 8845HS, 8&nbsp;cores</td><td data-l="GPU">NVIDIA RTX PRO 4000 Blackwell, 24&nbsp;GB</td><td data-l="Memory">96&nbsp;GB</td></tr>
     </tbody>
   </table></div>
 

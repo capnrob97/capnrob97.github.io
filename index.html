@@ -169,6 +169,15 @@
       { year: "numeric", month: "long", day: "numeric" });
   }
 
+  function workTime(from, to) {
+    // The time between the recorded start and end of the work on a result.
+    const min = Math.round((new Date(to) - new Date(from)) / 60000);
+    if (!from || !to || isNaN(min) || min < 0) return "";
+    const parts = [[Math.floor(min / 1440), "day"], [Math.floor(min / 60) % 24, "hour"], [min % 60, "minute"]]
+      .filter(([k, w]) => k || (w === "minute" && min === 0)).map(([k, w]) => k + " " + w + (k === 1 ? "" : "s"));
+    return "Elapsed Time: " + parts.join(" ");
+  }
+
   function render(data) {
     const cur = data.current || {};
     const box = document.getElementById("current");
@@ -218,6 +227,8 @@
       row.append(el("h3", "", r.title || ""), el("span", "value", r.value || ""));
       card.append(row);
       if (r.date) card.append(el("div", "meta", "Published " + fmtDate(r.date + "T12:00")));
+      const time = workTime(r.started, r.finished);
+      if (time) card.append(el("div", "meta", time));
       card.append(el("p", "", r.summary || ""));
       if (r.note) card.append(el("p", "note", r.note));
       const links = el("div", "links");

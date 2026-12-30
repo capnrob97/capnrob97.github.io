@@ -97,6 +97,16 @@ for i, r in enumerate(res):
         if k in r and not (isinstance(r[k], str) and r[k].startswith(site)):
             problems.append(f"results[{i}]: '{k}' must be a {site} link")
 
+# Optional: when the work on a result started and finished, both with their offset from UTC.
+for i, r in enumerate(res):
+    if "started" in r or "finished" in r:
+        try:
+            a, b = (datetime.fromisoformat(r[k]) for k in ("started", "finished"))
+            if a.utcoffset() is None or b.utcoffset() is None or a > b:
+                raise ValueError
+        except (KeyError, TypeError, ValueError):
+            problems.append(f"results[{i}]: 'started' and 'finished' must both be ISO date-times with an offset, in order")
+
 text = json.dumps(data)
 if re.search(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", text):
     problems.append("an email address appears in the file; remove it")

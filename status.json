@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T10:59:19-05:00",
+  "updated": "2026-12-30T12:02:24-05:00",
   "queue": [],
   "current": {
     "title": "Thin blocks on projective-plane sizes",
     "summary": "How many cells of a block three layers thick can be filled without filling all 8 corners of any box? We are studying an endless family of sizes that comes from projective planes, very regular patterns of points and lines. Clyde writes the Lean proof in stages, and Floyd and Bonnie prove smaller steps for it.",
     "state": "running",
-    "progress": "The final theorem is written and checked in Lean except for three small lemmas under it; two more small sizes are being added (updated Dec 30, 2026, 10:59 AM ET)",
+    "progress": "The main theorem is completely proved in Lean; the proof for the smallest sizes is nearly done (updated Dec 30, 2026, 12:02 PM ET)",
     "started": "2026-12-29"
   },
   "results": [

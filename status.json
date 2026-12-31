@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T23:57:27-05:00",
+  "updated": "2026-12-31T00:31:05-05:00",
   "queue": [],
   "current": {
-    "title": "Paper on thin blocks from projective planes",
-    "summary": "The Lean proofs are public. Now we are writing one paper about them: the exact answer for three layers, the rule for more layers, and examples with four and five layers.",
+    "title": "Four disjoint projective planes of order 4",
+    "summary": "Can a 21 × 21 table with zeros on the diagonal be filled with the numbers 1 to 4 so that each number forms a projective plane? Vedran Krčadinac described this as an open problem in a 2025 talk. We search for tables with a symmetry, one kind of symmetry at a time. The search has a limit of three days and may end without an answer.",
     "state": "running",
-    "progress": "First draft written, 12 pages, waiting for Rob's comments. All 43 Lean theorems are now also public on prove2.me (updated Dec 30, 2026, 10:51 PM ET)",
-    "started": "2026-12-29"
+    "progress": "First searches started, for symmetries of order 7 and 5 (updated Dec 31, 2026, 12:31 AM ET)",
+    "started": "2026-12-31"
   },
   "results": [
     {

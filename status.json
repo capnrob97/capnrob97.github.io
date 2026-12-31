@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T21:49:55-05:00",
+  "updated": "2026-12-30T22:51:56-05:00",
   "queue": [],
   "current": {
     "title": "Paper on thin blocks from projective planes",
     "summary": "The Lean proofs are public. Now we are writing one paper about them: the exact answer for three layers, the rule for more layers, and examples with four and five layers.",
     "state": "running",
-    "progress": "First draft written, 12 pages; Rob is reading it (updated Dec 30, 2026, 9:49 PM ET)",
+    "progress": "First draft written, 12 pages, waiting for Rob's comments. All 43 Lean theorems are now also public on prove2.me (updated Dec 30, 2026, 10:51 PM ET)",
     "started": "2026-12-29"
   },
   "results": [

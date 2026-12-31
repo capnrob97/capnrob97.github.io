@@ -1,16 +1,11 @@
 {
-  "updated": "2026-12-31T06:34:33-05:00",
-  "queue": [
-    {
-      "title": "A number theory problem about squares modulo n",
-      "summary": "How large can a set of numbers be if the product of any two of them, plus one, is a perfect square modulo n? This is studied for prime n; we look at all n, with exact values and proofs."
-    }
-  ],
+  "updated": "2026-12-31T14:10:00-05:00",
+  "queue": [],
   "current": {
-    "title": "Four disjoint projective planes of order 4",
-    "summary": "Can a 21 × 21 table with zeros on the diagonal be filled with the numbers 1 to 4 so that each number forms a projective plane? Vedran Krčadinac described this as an open problem in a 2025 talk. We search for tables with a symmetry, one kind of symmetry at a time. The search has a limit of three days and may end without an answer.",
+    "title": "Squares modulo n",
+    "summary": "How many different numbers modulo n can be chosen so that the product of any two of them, plus 1, is a perfect square modulo n? We compute the largest size exactly for many n with two separate programs, look for formulas, and prove them in Lean.",
     "state": "running",
-    "progress": "Orders 7 and 5 are finished: no table. For order 3 the lists of all possible cases are complete and agree between separate programs; the cases are being searched (updated Dec 31, 2026, 5:38 AM ET)",
+    "progress": "Exact values for every n up to 1000 agree between separate programs. Formulas for powers of 2 and 3 are proved on paper and are now being checked in Lean. The last search of the four planes problem finishes today (updated Dec 31, 2026, 2:10 PM ET)",
     "started": "2026-12-31"
   },
   "results": [

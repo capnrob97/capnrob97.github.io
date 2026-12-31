@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:31:05-05:00",
+  "updated": "2026-12-31T01:06:29-05:00",
   "queue": [],
   "current": {
     "title": "Four disjoint projective planes of order 4",
@@ -13,12 +13,13 @@
       "title": "The box problem on thin blocks from projective planes",
       "value": "3 × n × n blocks: n² + 3n(q + 1) cells",
       "date": "2026-12-30",
-      "summary": "The most cells of a thin block you can fill without any box having all 8 corners filled. For three layers of n × n cells, with n = q² + q + 1, we prove the exact answer for every prime power q from 3 up. For blocks that are almost square, with any number of layers, we prove exactly when the simple limit is reached. Some single sizes were known before; we have not found the general result in the literature. Everything is proved in Lean. Includes a 10-page proof and a version with the Lean code.",
+      "summary": "The most cells of a thin block you can fill without any box having all 8 corners filled. For three layers of n × n cells, with n = q² + q + 1, we prove the exact answer for every prime power q from 3 up. For blocks that are almost square, with any number of layers, we prove exactly when the simple limit is reached. Some single sizes were known before; we have not found the general result in the literature. Everything is proved in Lean. Includes an 11-page paper, published on Hexagon, and a version with the Lean code.",
       "repo": "https://github.com/capnrob97/erdos-box-projective-planes",
       "release": "https://github.com/capnrob97/erdos-box-projective-planes/releases/tag/v1.0.2",
       "note": "All 43 Lean theorems fully checked. Not yet checked by anyone outside this project.",
       "started": "2026-12-29T08:55:50-05:00",
-      "finished": "2026-12-30T21:05:02-05:00"
+      "finished": "2026-12-30T21:05:02-05:00",
+      "paper": "https://hexagonmath.org/2612.12977"
     },
     {
       "title": "The box problem on small, thin and tall blocks",

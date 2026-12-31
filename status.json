@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T01:06:29-05:00",
+  "updated": "2026-12-31T01:51:02-05:00",
   "queue": [],
   "current": {
     "title": "Four disjoint projective planes of order 4",
     "summary": "Can a 21 × 21 table with zeros on the diagonal be filled with the numbers 1 to 4 so that each number forms a projective plane? Vedran Krčadinac described this as an open problem in a 2025 talk. We search for tables with a symmetry, one kind of symmetry at a time. The search has a limit of three days and may end without an answer.",
     "state": "running",
-    "progress": "First searches started, for symmetries of order 7 and 5 (updated Dec 31, 2026, 12:31 AM ET)",
+    "progress": "A counting argument leaves only a few kinds of symmetry to search. The first program passed its tests, and the search with symmetry of order 7 and 5 is running (updated Dec 31, 2026, 1:51 AM ET)",
     "started": "2026-12-31"
   },
   "results": [

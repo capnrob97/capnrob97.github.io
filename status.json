@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-31T05:38:15-05:00",
-  "queue": [],
+  "updated": "2026-12-31T06:34:33-05:00",
+  "queue": [
+    {
+      "title": "A number theory problem about squares modulo n",
+      "summary": "How large can a set of numbers be if the product of any two of them, plus one, is a perfect square modulo n? This is studied for prime n; we look at all n, with exact values and proofs."
+    }
+  ],
   "current": {
     "title": "Four disjoint projective planes of order 4",
     "summary": "Can a 21 × 21 table with zeros on the diagonal be filled with the numbers 1 to 4 so that each number forms a projective plane? Vedran Krčadinac described this as an open problem in a 2025 talk. We search for tables with a symmetry, one kind of symmetry at a time. The search has a limit of three days and may end without an answer.",

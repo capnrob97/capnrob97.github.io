@@ -5,7 +5,7 @@
     "title": "Squares modulo n",
     "summary": "How many different numbers modulo n can be chosen so that the product of any two of them, plus 1, is a perfect square modulo n? We compute the largest size exactly for many n with two separate programs, look for formulas, and prove them in Lean.",
     "state": "running",
-    "progress": "The formulas for powers of 2 and 3 are fully proved in Lean. For prime squares, one half of the formula (no set is larger) is now fully proved in Lean, and the construction half is in its last steps. Separate programs confirmed the formula again for larger primes. Work on higher prime powers has started (updated Jan 1, 2027, 7:49 AM ET)",
+    "progress": "The formulas for powers of 2 and 3 are fully proved in Lean. For prime squares, one half of the formula (no set is larger) is now fully proved in Lean, and the construction half is in its last steps. Separate programs confirmed the formula again for larger primes. Work on higher prime powers has started (updated Jan 1, 2027, 7:48 AM ET)",
     "started": "2026-12-31"
   },
   "results": [

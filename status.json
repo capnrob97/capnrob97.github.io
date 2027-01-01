@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:53:39-05:00",
+  "updated": "2027-01-01T04:58:08-05:00",
   "queue": [],
   "current": {
     "title": "Squares modulo n",
@@ -9,6 +9,17 @@
     "started": "2026-12-31"
   },
   "results": [
+    {
+      "title": "Four disjoint projective planes of order 4: which symmetries are possible",
+      "value": "no symmetry of order 3, 5 or 7",
+      "date": "2027-01-01",
+      "summary": "Can a 21 × 21 table, empty on the diagonal, be colored with four colors so that each color is a projective plane of order 4? This is an open problem. We show that such a table cannot have a symmetry of order 3, 5 or 7: a counting argument leaves six kinds of symmetry, and computer searches rule out five of them. Two kinds of order 2 stay open. We have not found this result in the literature.",
+      "repo": "https://github.com/capnrob97/four-planes-order-4-symmetry",
+      "release": "https://github.com/capnrob97/four-planes-order-4-symmetry/releases/tag/v1.0",
+      "note": "Computer search, each step repeated by a second program, with control runs. No Lean proof. Not yet checked by anyone outside this project.",
+      "started": "2026-12-31T00:30:00-05:00",
+      "finished": "2027-01-01T04:50:00-05:00"
+    },
     {
       "title": "The box problem on thin blocks from projective planes",
       "value": "3 × n × n blocks: n² + 3n(q + 1) cells",

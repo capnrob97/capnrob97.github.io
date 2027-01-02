@@ -5,7 +5,7 @@
     "title": "Squares modulo n",
     "summary": "How many different numbers modulo n can be chosen so that the product of any two of them, plus 1, is a perfect square modulo n? We compute the largest size exactly for many n with two separate programs, look for formulas, and prove them in Lean.",
     "state": "checking",
-    "progress": "All the main theorems, including the version with a different shift, are now proved in Lean. The paper draft is written and being checked before Rob reviews it (updated Jan 2, 2027, 5:50 AM ET)",
+    "progress": "All the main theorems, including the version with a different shift, are now proved in Lean. The paper draft is written and being checked before Rob reviews it (updated Jan 2, 2027, 5:49 AM ET)",
     "started": "2026-12-31"
   },
   "results": [
